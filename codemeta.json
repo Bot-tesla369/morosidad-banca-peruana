@@ -1,0 +1,26 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Morosidad de la banca peruana",
+  "description": "Evolución de la morosidad neta de los bancos peruanos y efecto de su composición.",
+  "codeRepository": "https://github.com/Bot-tesla369/morosidad-banca-peruana",
+  "programmingLanguage": [
+    "Python",
+    "SQL"
+  ],
+  "inLanguage": "es",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Daniel",
+      "familyName": "Romero",
+      "url": "https://github.com/Bot-tesla369"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Claude",
+      "description": "Coautor: asistente de inteligencia artificial de Anthropic, usado mediante Claude Code",
+      "url": "https://claude.com/claude-code"
+    }
+  ]
+}
